@@ -1,3 +1,8 @@
+## Projects
+
+- [MuseBot](https://github.com/nebucoders/MuseBot), a robot museum guide
+- [Fire Fighting Robot](https://github.com/SujailXD/fire-fighting-robot) ([live simulation](https://sujailxd.github.io/fire-fighting-robot/simulation/))
+
 ## Certifications
 
 <a href="https://www.credential.net/0c769b4b-9e6d-4260-adde-86de8078d056">
