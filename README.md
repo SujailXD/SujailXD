@@ -4,6 +4,7 @@
 - [Fire Fighting Robot](https://github.com/SujailXD/fire-fighting-robot) ([live simulation](https://sujailxd.github.io/fire-fighting-robot/simulation/))
 - [Flood-Lift House](https://github.com/SujailXD/flood-lift-house) ([live simulation](https://sujailxd.github.io/flood-lift-house/))
 - [CAIETop](https://github.com/SujailXD/caietop) ([live website](https://caietop.pages.dev/))
+- [Chip](https://github.com/SujailXD/chip) ([live demo](https://sujailxd.github.io/chip/demo/))
 
 ## Certifications
 
