@@ -5,6 +5,7 @@
 - [Flood-Lift House](https://github.com/SujailXD/flood-lift-house) ([live simulation](https://sujailxd.github.io/flood-lift-house/))
 - [CAIETop](https://github.com/SujailXD/caietop) ([live website](https://caietop.pages.dev/))
 - [Chip](https://github.com/SujailXD/chip) ([live demo](https://sujailxd.github.io/chip/demo/))
+- [ESP32 Line Follower Robot](https://github.com/SujailXD/esp32-line-follower-robot) ([live simulation](https://sujailxd.github.io/esp32-line-follower-robot/simulation/))
 
 ## Certifications
 
