@@ -15,6 +15,18 @@
 <a href="https://www.credential.net/dc940cf2-ec4f-4305-b4cd-058ab5515ea6">
   <img src="https://api.accredible.com/v1/credentials/67atix8c/artifact/badge" alt="Agents and Workflows, OpenAI Academy" width="150">
 </a>
+<a href="https://www.credential.net/ba4bc08f-caac-479f-ab8a-4caae2410b80">
+  <img src="https://api.accredible.com/v1/credentials/vd76x6ev/artifact/badge" alt="Get Started with Codex, OpenAI Academy" width="150">
+</a>
+<a href="https://www.credential.net/c9bfa3b8-6627-4242-9503-1f56f253c27d">
+  <img src="https://api.accredible.com/v1/credentials/d8b37uan/artifact/badge" alt="Extend Codex Workflows, OpenAI Academy" width="150">
+</a>
+<a href="https://www.credential.net/12b00da3-ec6c-4fe0-b9dd-28bbeca80252">
+  <img src="https://api.accredible.com/v1/credentials/f3zzmnwq/artifact/badge" alt="Scale Codex Across Teams and Systems, OpenAI Academy" width="150">
+</a>
 
 - **AI Foundations**, OpenAI Academy (December 2026)
 - **Agents and Workflows**, OpenAI Academy (December 2026)
+- **Get Started with Codex**, OpenAI Academy (December 2026)
+- **Extend Codex Workflows**, OpenAI Academy (December 2026)
+- **Scale Codex Across Teams and Systems**, OpenAI Academy (December 2026)
