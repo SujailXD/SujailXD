@@ -8,6 +8,7 @@
 - [ESP32 Line Follower Robot](https://github.com/SujailXD/esp32-line-follower-robot) ([live simulation](https://sujailxd.github.io/esp32-line-follower-robot/simulation/))
 - [Pin Check](https://github.com/SujailXD/pin-check) ([live demo](https://sujailxd.github.io/pin-check/))
 - [Pseudocode Runner](https://github.com/SujailXD/pseudocode-runner) ([live demo](https://sujailxd.github.io/pseudocode-runner/))
+- [Loadshedding Planner](https://github.com/SujailXD/loadshedding-planner) ([live demo](https://sujailxd.github.io/loadshedding-planner/))
 
 ## Certifications
 
