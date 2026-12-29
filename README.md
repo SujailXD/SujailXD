@@ -9,6 +9,7 @@
 - [Pin Check](https://github.com/SujailXD/pin-check) ([live demo](https://sujailxd.github.io/pin-check/))
 - [Pseudocode Runner](https://github.com/SujailXD/pseudocode-runner) ([live demo](https://sujailxd.github.io/pseudocode-runner/))
 - [Loadshedding Planner](https://github.com/SujailXD/loadshedding-planner) ([live demo](https://sujailxd.github.io/loadshedding-planner/))
+- [Haptic Obstacle Belt](https://github.com/SujailXD/haptic-obstacle-belt) ([live simulation](https://sujailxd.github.io/haptic-obstacle-belt/simulation/))
 
 ## Certifications
 
