@@ -10,6 +10,7 @@
 - [Pseudocode Runner](https://github.com/SujailXD/pseudocode-runner) ([live demo](https://sujailxd.github.io/pseudocode-runner/))
 - [Loadshedding Planner](https://github.com/SujailXD/loadshedding-planner) ([live demo](https://sujailxd.github.io/loadshedding-planner/))
 - [Haptic Obstacle Belt](https://github.com/SujailXD/haptic-obstacle-belt) ([live simulation](https://sujailxd.github.io/haptic-obstacle-belt/simulation/))
+- [Menda Ball Machine](https://github.com/SujailXD/menda-ball-machine) ([live simulation](https://sujailxd.github.io/menda-ball-machine/))
 
 ## Certifications
 
