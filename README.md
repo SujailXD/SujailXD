@@ -1,4 +1,4 @@
-<img src="images/header.svg" width="100%" alt="Sujail Bin Abdullah. I build AI and robots that work.">
+<img src="images/cover.svg" width="100%" alt="Sujail Bin Abdullah. I build AI and robots that work.">
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sujail-bin-abdullah-59514442a/"><img src="images/b-linkedin.svg" alt="LinkedIn"></a>
