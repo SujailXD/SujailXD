@@ -65,6 +65,7 @@ robotics:    firmware, motor control, sensors, PCB design, simulation
 - [Pseudocode Runner](https://github.com/SujailXD/pseudocode-runner) ([live demo](https://sujailxd.github.io/pseudocode-runner/))
 - [Loadshedding Planner](https://github.com/SujailXD/loadshedding-planner) ([live demo](https://sujailxd.github.io/loadshedding-planner/))
 - [Menda Ball Machine](https://github.com/SujailXD/menda-ball-machine) ([live simulation](https://sujailxd.github.io/menda-ball-machine/))
+- [Flood Detection System](https://github.com/SujailXD/flood-detection-system) ([live simulation](https://sujailxd.github.io/flood-detection-system/simulation/))
 
 </details>
 
