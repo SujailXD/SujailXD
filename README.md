@@ -72,7 +72,7 @@ robotics:    firmware, motor control, sensors, PCB design, simulation
 ### `04 / THE RECORD`
 
 <p align="center">
-<img src="images/record-1.svg" alt="Now: Working on new projects; President (Presidency Robotics Club); Vice President (Presidency Coding Club). 2026: WRO Asia-Pacific Open Championship (Silver award, Future Innovators, MuseBot AI, Hyderabad); WRO Bangladesh National Championship (Silver, Future Innovators, MuseBot AI); Science Fair, 1st place (Top 3 for five years in a row); 13 pull requests merged (Into 10 open source projects); 5 OpenAI Academy certificates">
+<img src="images/record-1.svg" alt="Now: Working on new projects; President (Presidency Robotics Club); Vice President (Presidency Coding Club). 2026: WRO Asia-Pacific Open Championship (Silver award, Future Innovators, MuseBot AI, Hyderabad); WRO Bangladesh National Championship (Silver, Future Innovators, MuseBot AI); Science Fair, 1st place (Top 3 for five years in a row); 17 pull requests merged (Into 12 open source projects); 5 OpenAI Academy certificates">
 <img src="images/record-2.svg" alt="2025: Science Fair, 2nd place; WRO Bangladesh, Future Engineers (Self-driving car, The Circuit Chaser). 2024: Presidency Robotics Olympiad, 1st place; Science Fair, 1st place; Co-founder (NebuCoders). 2023: Science Fair, 3rd place. 2022: Science Fair, 2nd place">
 </p>
 
