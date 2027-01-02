@@ -67,6 +67,7 @@ robotics:    firmware, motor control, sensors, PCB design, simulation
 - [Menda Ball Machine](https://github.com/SujailXD/menda-ball-machine) ([live simulation](https://sujailxd.github.io/menda-ball-machine/))
 - [Flood Detection System](https://github.com/SujailXD/flood-detection-system) ([live simulation](https://sujailxd.github.io/flood-detection-system/simulation/))
 - [ESP32 Microbot](https://github.com/SujailXD/esp32-microbot) ([live simulation](https://sujailxd.github.io/esp32-microbot/simulation/))
+- [Water Level Detection](https://github.com/SujailXD/water-level-detection) ([live simulation](https://sujailxd.github.io/water-level-detection/simulation/))
 
 </details>
 
