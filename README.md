@@ -73,7 +73,7 @@ robotics:    firmware, motor control, sensors, PCB design, simulation
 ### `04 / THE RECORD`
 
 <p align="center">
-<img src="images/record-1.svg" alt="Now: Working on new projects; President (Presidency Robotics Club); Vice President (Presidency Coding Club). 2026: WRO Asia-Pacific Open Championship (Silver award, Future Innovators, MuseBot AI, Hyderabad); WRO Bangladesh National Championship (Silver, Future Innovators, MuseBot AI); Science Fair, 1st place (Top 3 for five years in a row); 29 pull requests merged (Into 15 open source projects); 5 OpenAI Academy certificates">
+<img src="images/record-1.svg" alt="Now: Working on new projects; President (Presidency Robotics Club); Vice President (Presidency Coding Club). 2026: WRO Asia-Pacific Open Championship (Silver award, Future Innovators, MuseBot AI, Hyderabad); WRO Bangladesh National Championship (Silver, Future Innovators, MuseBot AI); Science Fair, 1st place (Top 3 for five years in a row); 29 pull requests merged (Into 15 open source projects); 6 OpenAI Academy certificates">
 <img src="images/record-2.svg" alt="2025: Science Fair, 2nd place; WRO Bangladesh, Future Engineers (Self-driving car, The Circuit Chaser). 2024: Presidency Robotics Olympiad, 1st place; Science Fair, 1st place; Co-founder (NebuCoders). 2023: Science Fair, 3rd place. 2022: Science Fair, 2nd place">
 </p>
 
@@ -106,4 +106,5 @@ robotics:    firmware, motor control, sensors, PCB design, simulation
 <a href="https://www.credential.net/ba4bc08f-caac-479f-ab8a-4caae2410b80"><img src="images/cert-3.svg" alt="Get Started with Codex, OpenAI Academy, December 2026"></a>
 <a href="https://www.credential.net/c9bfa3b8-6627-4242-9503-1f56f253c27d"><img src="images/cert-4.svg" alt="Extend Codex Workflows, OpenAI Academy, December 2026"></a>
 <a href="https://www.credential.net/12b00da3-ec6c-4fe0-b9dd-28bbeca80252"><img src="images/cert-5.svg" alt="Scale Codex Across Teams and Systems, OpenAI Academy, December 2026"></a>
+<a href="https://www.credential.net/d3fb3da5-525a-4d9f-9098-39f6ae48822a"><img src="images/cert-6.svg" alt="Build with AI: Codex Pathway completion certificate, OpenAI Academy, December 2026"></a>
 </p>
